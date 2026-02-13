@@ -1,4 +1,4 @@
-module github.com/nezhahq/xsyslog
+module github.com/refactorai/xsyslog
 
 go 1.18
 
